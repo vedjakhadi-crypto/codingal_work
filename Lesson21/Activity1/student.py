@@ -25,4 +25,3 @@ print("Shcools and grade for Ved: ",ved.school,ved.grade)
 Student.school = "Kendriya Vidyalay"
 print("Shcools and grade for Gyan: ",Student.school,Student.grade)
 print("Shcools and grade for Ved: ",Student.school,Student.grade)
-
